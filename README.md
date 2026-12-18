@@ -1,6 +1,7 @@
 ## 🌠 About Me:
 
 B.Eng. Computer Engineering graduate with First-Class Honours (4.50/5.00 CGPA) and Best Graduating Student in the Department of Computer Engineering, University of Uyo. 🏆
+
 Research Assistant at the University of Uyo 🔬
 
 Passionate about designing, implementing, and training neural networks on small- and large-scale datasets. 🧠
